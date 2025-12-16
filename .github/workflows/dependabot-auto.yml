@@ -17,7 +17,7 @@ jobs:
       - name: Update dist folder
         run: npm ci && npm run dist
       - name: Commit dist folder
-        uses: stefanzweifel/git-auto-commit-action@v4
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "[dependabot skip] Update dist"
           commit_options: --no-verify --allow-empty
